@@ -1,0 +1,10 @@
+Billing Policy
+
+Duplicate charges should be reviewed by the billing team.
+
+Refund requests require:
+- Transaction ID
+- Account Email
+- Payment Date
+
+Billing disputes are usually resolved within 3-5 business days.
